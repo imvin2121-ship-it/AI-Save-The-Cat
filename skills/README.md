@@ -14,5 +14,10 @@ film and music-video production:
   camera at zero video-generation quota. Example render scripts included;
   supply your own sprite strip and plates under `assets/`.
 
+- **verify-built-artifact** — verify a built artifact in the conditions
+  the user will actually use it: cold playback tests, moving-picture and
+  audio checks, and count reconciliation against source files before
+  claiming anything works.
+
 Each skill is a self-contained `SKILL.md` playbook an AI coding/production
 agent can follow.
